@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7fafc">
+<meta name="description" content="Devansh Sen — IT Engineer. Explore my IT infrastructure experience, technical skills and education.">
+<title>Devansh Sen | IT Support & Infrastructure</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="reading-progress" aria-hidden="true"></div>
+<header class="topbar">
+  <div class="nav-wrap">
+    <a class="brand" href="#home" aria-label="Devansh Sen home"><span class="brand-mark">D<span>S</span></span><span class="brand-name">Devansh Sen<small>IT PORTFOLIO</small></span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Open navigation"><span></span><span></span><span></span></button>
+    <nav id="navigation" aria-label="Main navigation">
+      <a href="#home" class="active">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a class="mobile-contact" href="#contact">Contact</a>
+    </nav>
+    <a class="nav-contact" href="#contact"><span class="icon" data-icon="mail"></span> Contact</a>
+  </div>
+</header>
+<main>
+<section id="home" class="hero">
+  <div class="hero-grid shell">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="live-dot"></span> IT SUPPORT &amp; INFRASTRUCTURE</div>
+      <h1>Hi, I’m <span>Devansh Sen.</span></h1>
+      <p class="hero-role">IT Engineer</p>
+      <p class="intro">I keep systems running, solve technical issues and support end users across enterprise IT environments.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="Devansh-Sen-Resume.pdf" download><span class="icon" data-icon="download"></span> Download resume</a>
+        <a class="button secondary" href="#experience"><span class="icon" data-icon="briefcase"></span> View experience</a>
+      </div>
+      <div class="location"><span class="icon" data-icon="pin"></span> Bhopal / Vidisha, Madhya Pradesh</div>
+    </div>
+    <div class="hero-art">
+      <div class="portrait-scene">
+        <svg class="orbit-art" viewBox="0 0 500 430" aria-hidden="true">
+          <defs>
+            <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#83a9bd" stroke-opacity=".21" stroke-width="1"/></pattern>
+            <radialGradient id="fade"><stop offset=".45" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+            <mask id="gridmask"><ellipse cx="250" cy="215" rx="250" ry="210" fill="url(#fade)"/></mask>
+          </defs>
+          <rect width="500" height="430" fill="url(#grid)" mask="url(#gridmask)"/>
+          <g fill="none" stroke="#318caa" stroke-width="1">
+            <circle cx="250" cy="211" r="175" opacity=".32" stroke-dasharray="3 6"/>
+            <circle cx="250" cy="211" r="153" opacity=".48"/>
+            <ellipse cx="250" cy="211" rx="226" ry="87" transform="rotate(-24 250 211)" opacity=".46"/>
+            <path d="M94 130h-25l-22 22m354 110h32l20 20M159 352l-15 24h-39M340 66l17-20h42" opacity=".65"/>
+          </g>
+          <g fill="#168c9d"><circle cx="94" cy="130" r="4"/><circle cx="401" cy="262" r="4"/><circle cx="159" cy="352" r="4"/><circle cx="340" cy="66" r="4"/></g>
+        </svg>
+        <div class="portrait-ring"><img src="devansh-profile.jpg" alt="Devansh Sen" width="400" height="400"></div>
+        <div class="float-tag tag-top"><span class="icon" data-icon="network"></span> Networking</div>
+        <div class="float-tag tag-bottom"><span class="icon" data-icon="monitor"></span> IT support</div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="summary-band">
+  <div class="shell summary-grid">
+    <div class="summary-item"><span class="summary-icon icon" data-icon="layers"></span><div><strong>3+ years</strong><small>Hands-on IT experience</small></div></div>
+    <div class="summary-item"><span class="summary-icon icon" data-icon="monitor"></span><div><strong>IT support</strong><small>Enterprise &amp; BPO environments</small></div></div>
+    <div class="summary-item"><span class="summary-icon icon" data-icon="network"></span><div><strong>IT infrastructure</strong><small>Systems, networks &amp; access</small></div></div>
+  </div>
+</div>
+<section id="about" class="section shell about-section">
+  <div class="about-layout">
+    <div class="section-heading"><div class="section-kicker">ABOUT ME</div><h2>IT support with a systems mindset.</h2></div>
+    <div class="about-copy"><p>I’m an IT engineer based in Bhopal with hands-on experience supporting Windows and Linux systems, managing user access and troubleshooting network and hardware issues.</p><p>My focus includes Active Directory and Group Policy, endpoint security, backup and recovery, and system monitoring. I also use basic Python, SQL, HTML and CSS knowledge to support simple technical tasks.</p><div class="focus-tags"><span>System administration</span><span>IT service management</span><span>Backup &amp; security</span></div></div>
+  </div>
+</section>
+<section id="skills" class="section shell">
+  <div class="section-heading"><div class="section-kicker">TECHNICAL EXPERTISE</div><h2>Skills &amp; tools</h2><p>Practical capabilities across everyday support and infrastructure operations.</p></div>
+  <div class="tabs" role="tablist" aria-label="Filter skills">
+    <button role="tab" aria-selected="true" data-filter="all">All skills</button>
+    <button role="tab" aria-selected="false" data-filter="systems">Systems</button>
+    <button role="tab" aria-selected="false" data-filter="network">Networking</button>
+    <button role="tab" aria-selected="false" data-filter="support">Support</button>
+  </div>
+  <div id="skill-cards" class="skill-grid" aria-live="polite"></div>
+</section>
+<section id="experience" class="section experience-section">
+  <div class="shell">
+    <div class="section-heading"><div class="section-kicker">CAREER HISTORY</div><h2>Professional experience</h2><p>My journey from hardware support to enterprise IT operations.</p></div>
+    <div class="timeline">
+      <article class="timeline-item current">
+        <div class="timeline-marker"></div>
+        <div class="job-card">
+          <div class="job-top"><div><div class="company">Technotask Business Solutions Pvt. Ltd.</div><h3>Information Technology Engineer</h3></div><span class="date">May 2026 – Present</span></div>
+          <ul><li>Resolve end-user hardware, software, operating system and connectivity incidents.</li><li>Deploy and configure workstations, applications and system images.</li><li>Support Active Directory, Group Policy, endpoint security and user access.</li><li>Troubleshoot LAN/WAN, DNS, DHCP and network shares within SLA timelines.</li></ul>
+        </div>
+      </article>
+      <article class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="job-card">
+          <div class="job-top"><div><div class="company">Magnum Group · Bhopal</div><h3>IT Engineer</h3></div><span class="date">May 2025 – May 2026</span></div>
+          <ul><li>Delivered IT support in a high-availability BPO environment.</li><li>Supported Windows, Windows Server and business applications.</li><li>Assisted with routers, switches, endpoint security and server-room operations.</li></ul>
+        </div>
+      </article>
+      <article class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="job-card">
+          <div class="job-top"><div><div class="company">Solution Point · Vidisha</div><h3>Computer Hardware &amp; Software Technician</h3></div><span class="date">2021 – 2024</span></div>
+          <ul><li>Assembled and repaired desktops, installed operating systems and handled software troubleshooting and maintenance.</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<section id="projects" class="section shell">
+  <div class="section-heading"><div class="section-kicker">ACADEMIC WORK</div><h2>Project spotlight</h2></div>
+  <article class="project-card">
+    <div class="project-visual" aria-hidden="true">
+      <svg viewBox="0 0 240 160" fill="none">
+        <defs><linearGradient id="water" x2="0" y2="1"><stop stop-color="#247e91"/><stop offset="1" stop-color="#102a49"/></linearGradient></defs>
+        <rect x="15" y="16" width="210" height="128" rx="10" fill="url(#water)" stroke="#58b8c0"/>
+        <path d="M16 51c18-13 35 13 52 0s34 13 52 0 35 13 53 0 35 12 51 0M16 75c18-13 35 13 52 0s34 13 52 0 35 13 53 0 35 12 51 0" stroke="#7bdccf" opacity=".55"/>
+        <path d="M70 118c14-24 28-30 42-11 10-25 25-32 40-5 8-17 17-19 28 14" stroke="#7ff1dc" stroke-width="2" stroke-linecap="round"/>
+        <g fill="#a1f2e2"><circle cx="50" cy="92" r="2"/><circle cx="89" cy="65" r="2"/><circle cx="155" cy="45" r="2.5"/><circle cx="192" cy="87" r="2"/></g>
+      </svg>
+    </div>
+    <div class="project-copy"><div class="company">Computer Science · Academic project</div><h3>Underwater Image Restoration</h3><p>Explored techniques to improve underwater image clarity, including color correction, haze reduction and denoising using Python and image-processing methods.</p><div class="focus-tags"><span>Python</span><span>Image processing</span><span>Machine learning</span></div>
+      <details class="project-details"><summary>Project details</summary><p>Explored dark channel prior and gray world approaches alongside backscatter reduction and denoising. The project examined how these methods can improve the visibility and color of underwater images.</p></details>
+    </div>
+  </article>
+</section>
+<section id="education" class="section shell">
+  <div class="section-heading"><div class="section-kicker">ACADEMIC BACKGROUND</div><h2>Education</h2></div>
+  <div class="education-card">
+    <div class="edu-icon icon" data-icon="graduation"></div>
+    <div class="edu-body"><div class="company">Truba College of Science &amp; Technology · Bhopal</div><h3>B.Tech · Computer Science and Engineering</h3><p>Undergraduate degree · 2021 – 2025</p></div>
+    <div class="cgpa"><strong>8.26</strong><small>CGPA</small></div>
+  </div>
+  <div class="school-grid">
+    <div><strong>Class 12th · MP Board</strong><span>Govt. Excellence H.S. School, Vidisha</span><small>2020 – 2021 · 88.6%</small></div>
+    <div><strong>Class 10th · MP Board</strong><span>Govt. Excellence H.S. School, Vidisha</span><small>2018 – 2019 · 89.2%</small></div>
+  </div>
+</section>
+<section id="contact" class="contact-section">
+  <div class="shell contact-box">
+    <div><div class="section-kicker">GET IN TOUCH</div><h2>Let’s connect.</h2><p>For IT support opportunities and professional conversations, reach out by email.</p></div>
+    <div class="contact-actions"><a class="button primary" href="mailto:devanshsen46@gmail.com"><span class="icon" data-icon="mail"></span> Email me</a><a class="button secondary" href="https://www.linkedin.com/in/er-devansh-sen-b7a23b2a5" target="_blank" rel="noopener noreferrer"><span class="icon" data-icon="linkedin"></span> LinkedIn</a><button class="button secondary" id="copy-email"><span class="icon" data-icon="copy"></span> Copy email</button></div>
+  </div>
+</section>
+</main>
+<footer><div class="shell footer-wrap"><span>© <span id="year">2026</span> Devansh Sen</span><a href="#home">Back to top</a></div></footer>
+<div class="toast" role="status" id="toast"></div>
+</body>
+</html>
